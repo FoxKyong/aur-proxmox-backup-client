@@ -34,8 +34,8 @@ use it anyway, set `_gitproto=git` at the top of the `source` block in the
 
 ## How releases are pinned
 
-Upstream git-tags only some releases (`v4.2.0`, `v4.2.8`); the other point
-releases (`4.2.1`–`4.2.7`, `4.2.9`, `4.2.10`, …) exist solely as
+Upstream git-tags only some releases (`v4.2.0`, `v4.2.8`, `v4.2.10`); the other
+point releases (`4.2.1`–`4.2.7`, `4.2.9`, `4.2.11`, `4.2.12`, …) exist solely as
 `debian/changelog` entries and apt packages, with no matching git tag. Each
 bump therefore pins:
 
@@ -48,7 +48,9 @@ Two patches are applied in `prepare()`:
 - `0001-…` re-routes the proxmox workspace crates to the local `../proxmox`
   checkout and strips the server package so only the client builds. It may need
   a refresh when a release adds, removes or changes a dependency in the root
-  `[dependencies]` block or removes one from `[workspace.dependencies]`.
+  `[dependencies]` block or removes one from `[workspace.dependencies]`, and
+  when the client crates start using a proxmox crate that is not on crates.io
+  (its commented-out redirect in `[patch.crates-io]` then has to be enabled).
 - `0002-…` drops all but the client man pages.
 
 ## License
