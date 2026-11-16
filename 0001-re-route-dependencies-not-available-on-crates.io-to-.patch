@@ -5,11 +5,11 @@ Subject: [PATCH] re-route dependencies not available on crates.io to git repos
 
 Signed-off-by: Thomas Lamprecht <thomas@lamprecht.org>
 ---
- Cargo.toml | 165 ++++++++++------------------------------------------
- 1 file changed, 32 insertions(+), 133 deletions(-)
+ Cargo.toml |  167 ++++++++++++------------------------------------------------
+ 1 file changed, 33 insertions(+), 134 deletions(-)
 
 diff --git a/Cargo.toml b/Cargo.toml
-index 0d822b9..94f7c73 100644
+index 73d8122..4e1d201 100644
 --- a/Cargo.toml
 +++ b/Cargo.toml
 @@ -41,8 +41,6 @@ members = [
@@ -21,7 +21,7 @@ index 0d822b9..94f7c73 100644
  
      "pxar-bin",
  ]
-@@ -169,163 +167,64 @@ xdg = "2.2"
+@@ -170,164 +168,65 @@ xdg = "2.2"
  zstd = "0.13"
  zstd-safe = "7"
  
@@ -191,8 +191,10 @@ index 0d822b9..94f7c73 100644
 +proxmox-serde = { path = "../proxmox/proxmox-serde" }
  #proxmox-shared-cache = { path = "../proxmox/proxmox-shared-cache" }
 -#proxmox-shared-memory = { path = "../proxmox/proxmox-shared-memory" }
+-#proxmox-simple-config = { path = "../proxmox/proxmox-simple-config" }
 -#proxmox-sortable-macro = { path = "../proxmox/proxmox-sortable-macro" }
 +proxmox-shared-memory = { path = "../proxmox/proxmox-shared-memory" }
++proxmox-simple-config = { path = "../proxmox/proxmox-simple-config" }
 +proxmox-sortable-macro = { path = "../proxmox/proxmox-sortable-macro" }
  #proxmox-subscription = { path = "../proxmox/proxmox-subscription" }
 -#proxmox-sys = { path = "../proxmox/proxmox-sys" }
