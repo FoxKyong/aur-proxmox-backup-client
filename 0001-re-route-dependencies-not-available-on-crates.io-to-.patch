@@ -9,7 +9,7 @@ Signed-off-by: Thomas Lamprecht <thomas@lamprecht.org>
  1 file changed, 33 insertions(+), 134 deletions(-)
 
 diff --git a/Cargo.toml b/Cargo.toml
-index 73d8122..4e1d201 100644
+index 67245fe..9e2371e 100644
 --- a/Cargo.toml
 +++ b/Cargo.toml
 @@ -41,8 +41,6 @@ members = [

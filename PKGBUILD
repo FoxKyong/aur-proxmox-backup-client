@@ -2,13 +2,13 @@
 # Maintainer: Thomas Lamprecht <thomas@lamprecht.org>
 # Contributor: Radim Vančo (FoxKyong) <radim.vanco@jifox.cz>
 pkgname=proxmox-backup-client
-pkgver=4.2.11
+pkgver=4.2.12
 pkgrel=1
 # NOTE: upstream tags only some releases (v4.2.0, v4.2.8, v4.2.10); the rest exist
-# solely as debian/changelog entries (and apt packages), so there is no v4.2.11
-# git tag. Pin the proxmox-backup source by the "bump version to 4.2.11-1"
+# solely as debian/changelog entries (and apt packages), so there is no v4.2.12
+# git tag. Pin the proxmox-backup source by the "bump version to 4.2.12-1"
 # commit instead.
-_pbs_commit=a7eb4e8a1477df960570fa72e9e7e2b8ac58bdab
+_pbs_commit=52d3073c9f17385fce8369aecabfc535233747d6
 pkgdesc="Client for Proxmox Backup Server"
 arch=('x86_64' 'aarch64')
 url="https://pbs.proxmox.com"
@@ -27,7 +27,7 @@ options=(!lto)
 _gitproto=git+https
 source=(
     "$pkgname-$pkgver::${_gitproto}://git.proxmox.com/git/proxmox-backup.git#commit=$_pbs_commit"
-    "proxmox::${_gitproto}://git.proxmox.com/git/proxmox.git#commit=9bf4383b6ad4225367c7824023ad74769388de8f"
+    "proxmox::${_gitproto}://git.proxmox.com/git/proxmox.git#commit=06f52da3de3d0ff1942b8dc5b8d26481b5a08552"
     "proxmox-fuse::${_gitproto}://git.proxmox.com/git/proxmox-fuse.git"
     "pxar::${_gitproto}://git.proxmox.com/git/pxar.git"
     "pathpatterns::${_gitproto}://git.proxmox.com/git/pathpatterns.git"
