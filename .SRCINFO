@@ -1,6 +1,6 @@
 pkgbase = proxmox-backup-client
 	pkgdesc = Client for Proxmox Backup Server
-	pkgver = 4.2.12
+	pkgver = 4.2.14
 	pkgrel = 1
 	url = https://pbs.proxmox.com
 	arch = x86_64
@@ -18,8 +18,8 @@ pkgbase = proxmox-backup-client
 	depends = gcc-libs
 	depends = openssl
 	options = !lto
-	source = proxmox-backup-client-4.2.12::git+https://git.proxmox.com/git/proxmox-backup.git#commit=52d3073c9f17385fce8369aecabfc535233747d6
-	source = proxmox::git+https://git.proxmox.com/git/proxmox.git#commit=06f52da3de3d0ff1942b8dc5b8d26481b5a08552
+	source = proxmox-backup-client-4.2.14::git+https://git.proxmox.com/git/proxmox-backup.git#commit=b6aa2aa4f45c9bc5aa25b5239604e258bf0ab4cb
+	source = proxmox::git+https://git.proxmox.com/git/proxmox.git#commit=8d4e3bf7f94758f72a7e33e9f5cd1b565f57e08e
 	source = proxmox-fuse::git+https://git.proxmox.com/git/proxmox-fuse.git
 	source = pxar::git+https://git.proxmox.com/git/pxar.git
 	source = pathpatterns::git+https://git.proxmox.com/git/pathpatterns.git
